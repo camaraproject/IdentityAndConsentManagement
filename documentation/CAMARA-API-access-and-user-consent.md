@@ -475,7 +475,7 @@ The "Camara Security and Interoperability Profile" provides details of how an AP
 
 The specific authorization flows to be used will be agreed upon during the onboarding process, happening between the API consumer and the API provider, taking into account the declared purpose for accessing the API, whilst also being subject to the prevailing legal framework dictated by local legislation.
 
-In cases where personal data is processed by the API and users can exercise their rights through mechanisms such as opt-in and/or opt-out, the use of three-legged access tokens is mandatory. This ensures that the API remains in compliance with privacy regulations, upholding the principles of transparency and user-centric privacy-by-design.
+In cases where personal data is processed by the API and users can exercise their rights through mechanisms such as opt-in and/or opt-out, the use of three-legged access tokens is mandatory. This helps ensure that the API remains in compliance with privacy regulations, upholding the principles of transparency and user-centric privacy-by-design.
 ```
 
 This statement informs potential API customers why the API specification does not list specific grant types and how to find out which authorization flows they can use.
